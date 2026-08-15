@@ -8,7 +8,7 @@
 
 ### DeepSeek & Harness
 
-- [DeepSeek Harness架构设计.pdf](./DeepSeek Harness架构设计.pdf) — 系统讲解 Harness 的整体架构设计
+- [DeepSeek Harness架构设计.pdf](./DeepSeek%20Harness架构设计.pdf) — 系统讲解 Harness 的整体架构设计
 
 ### Claude Code
 
