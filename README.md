@@ -4,6 +4,22 @@
 
 > 📌 仓库会持续更新，欢迎 Star & Watch，第一时间获取新资料。
 
+## 💬 加入《Harness实战交流群》
+
+一个人摸索不如一群人踩坑。如果你想和更多正在实战中使用 Harness 的兄弟交流：
+
+**添加微信，备注「Harness」，拉你进《Harness实战交流群》**
+
+<p align="center">
+  <img src="./大号.jpg" width="260" alt="微信群二维码" />
+</p>
+
+群里可以聊：
+
+- Harness 架构与源码的理解与疑问
+- Claude Code 的使用技巧与实战经验
+- AI Agent、大模型的最新实践与动态
+
 ## 📚 资料目录
 
 ### DeepSeek & Harness
@@ -28,22 +44,6 @@
 - 正在做 AI 工程化 / Agent 框架选型的技术同学
 - 使用 / 研究 Claude Code，想提升使用效率的同学
 - 对大模型技术原理与应用感兴趣的所有人
-
-## 💬 加入《Harness实战交流群》
-
-一个人摸索不如一群人踩坑。如果你想和更多正在实战中使用 Harness 的兄弟交流：
-
-**添加微信，备注「Harness」，拉你进《Harness实战交流群》**
-
-<p align="center">
-  <img src="./大号.jpg" width="260" alt="微信群二维码" />
-</p>
-
-群里可以聊：
-
-- Harness 架构与源码的理解与疑问
-- Claude Code 的使用技巧与实战经验
-- AI Agent、大模型的最新实践与动态
 
 ## ⭐ 支持一下
 
