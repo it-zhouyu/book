@@ -28,7 +28,7 @@
 
 ### Claude Code
 
-- 整理中，持续更新…
+- [Claude Code架构设计.pdf](./Claude%20Code架构设计.pdf) — 系统讲解 Claude Code 的整体架构设计
 
 ### AI Agent
 
