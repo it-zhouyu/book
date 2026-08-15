@@ -1,0 +1,50 @@
+# AI 电子书资料库
+
+持续收录 DeepSeek Harness、Claude Code、AI Agent、大模型等方向的电子书与学习资料，都是精心整理的干货，供想深入 AI 工程化与大模型技术的同学学习参考。
+
+> 📌 仓库会持续更新，欢迎 Star & Watch，第一时间获取新资料。
+
+## 📚 资料目录
+
+### DeepSeek & Harness
+
+- [DeepSeek-Harness-架构设计.pdf](./DeepSeek-Harness-架构设计.pdf) — 系统讲解 Harness 的整体架构设计
+
+### Claude Code
+
+- 整理中，持续更新…
+
+### AI Agent
+
+- 整理中，持续更新…
+
+### 大模型（LLM）
+
+- 整理中，持续更新…
+
+## 📖 适合谁看
+
+- 想理解 Harness 架构与设计取舍的开发者
+- 正在做 AI 工程化 / Agent 框架选型的技术同学
+- 使用 / 研究 Claude Code，想提升使用效率的同学
+- 对大模型技术原理与应用感兴趣的所有人
+
+## 💬 加入《Harness实战交流群》
+
+一个人摸索不如一群人踩坑。如果你想和更多正在实战中使用 Harness 的兄弟交流：
+
+**添加微信，备注「Harness」，拉你进《Harness实战交流群》**
+
+<p align="center">
+  <img src="./大号.jpg" width="260" alt="微信群二维码" />
+</p>
+
+群里可以聊：
+
+- Harness 架构与源码的理解与疑问
+- Claude Code 的使用技巧与实战经验
+- AI Agent、大模型的最新实践与动态
+
+## ⭐ 支持一下
+
+如果这些资料对你有帮助，欢迎给仓库点个 Star，也欢迎分享给身边有需要的朋友。
