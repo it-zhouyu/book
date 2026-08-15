@@ -32,11 +32,11 @@
 
 ### AI Agent
 
-- 整理中，持续更新…
+- [AI Agent面试题.pdf](./AI%20Agent面试题.pdf) — ReAct/Plan-Act、Agentic-RAG、MCP、多智能体协作等高频面试题精讲，共 50 题
 
 ### 大模型（LLM）
 
-- 整理中，持续更新…
+- [大模型底层面试题.pdf](./大模型底层面试题.pdf) — 从神经网络基础、Transformer 架构到训练与推理优化的高频面试题精讲，共 85 题
 
 ## 📖 适合谁看
 
