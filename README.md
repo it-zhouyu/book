@@ -11,7 +11,7 @@
 **添加微信，备注「Harness」，拉你进《AI Agent Harness实战交流群》**
 
 <p align="center">
-  <img src="./大号.jpg" width="260" alt="微信群二维码" />
+  <img src="./微信二维码.jpg" width="260" alt="微信群二维码" />
 </p>
 
 群里可以聊：
